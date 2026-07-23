@@ -1,21 +1,24 @@
 # Automation Toolkit
 
-Automation Toolkit adalah aplikasi desktop berbasis Python yang membantu mengotomatisasi pekerjaan Office dan Engineering.
+Desktop automation toolkit built with Python and PySide6.
 
-## Modules
+## Features
 
-- Excel Automation
-- PDF Automation
-- Report Generator
-- File Management
+### Excel
+- Merge Workbook
+- Remove Duplicate
+- Split Data
+
+### PDF
+- Coming Soon
+
+### File
+- Coming Soon
 
 ## Tech Stack
 
 - Python
 - PySide6
-- Pandas
 - OpenPyXL
-
-## Status
-
-🚧 Development
+- Pandas
+- PyInstaller
